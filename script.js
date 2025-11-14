@@ -1,13 +1,26 @@
 function cambio(){
     const fondo = document.getElementById("fondo");
-
+    const containers = document.querySelectorAll(".container-light , .container-dark");
+    const buttons = document.querySelectorAll(".button-light , .button-dark");
+    
+    
     if (fondo.classList.contains("lightBackground")) {
         fondo.classList.remove("lightBackground");
         fondo.classList.add("darkBackground");
 
+        for (i = 0; i < containers.length; i++) {
+            containers[i].classList.replace("container-light", "container-dark");
+            buttons[i].classList.replace("button-light", "button-dark");
+        }
+
     } else {
         fondo.classList.remove("darkBackground");
         fondo.classList.add("lightBackground");
+
+        for (i = 0; i < containers.length; i++) {
+            containers[i].classList.replace("container-dark", "container-light");
+            buttons[i].classList.replace("button-dark", "button-light");
+        }
     }
 
 }

@@ -39,6 +39,39 @@ body{
     color: #000000;
 }
 
+.container-light{
+    border: 1px solid gray;
+    background-color: beige;
+}
+.container-dark{
+    border: 1px solid white;
+    background-color: #413f3f;
+}
+
+button{
+    padding: .5rem 1rem .5rem 1rem;
+    border-radius: .5rem;
+    border: none;
+    cursor: pointer;
+}
+
+.button-light{
+    background-color: #4CAF50;
+    color: white;
+}
+
+.button-dark{
+    background-color: #da0e2d;
+    color: white;
+}
+
+#numero{
+    padding: .5rem;
+    border-radius: .5rem;
+    border: 1px solid gray;
+    width: 50%;
+    text-align: center;
+}
 
 #datos, #lista{
     display: none;
